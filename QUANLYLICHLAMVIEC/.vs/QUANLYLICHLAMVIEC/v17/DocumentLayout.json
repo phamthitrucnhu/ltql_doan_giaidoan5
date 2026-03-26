@@ -1,0 +1,315 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\data\\quanlylichlamviecconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\data\\quanlylichlamviecconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\quanlylichlamviec\\forms\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\forms\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\quanlylichlamviec\\forms\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\forms\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\quanlylichlamviec\\forms\\frmcalam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\forms\\frmcalam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\forms\\frmlichlamviec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\forms\\frmlichlamviec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\quanlylichlamviec\\forms\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\forms\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\forms\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\forms\\frmmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\reports\\thongkelich.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\reports\\thongkelich.rdlc||{46F6D2A1-5E86-4080-A799-01F3D0E23796}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\reports\\qllichlamviecdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\reports\\qllichlamviecdataset.xsd||{07AC752B-D2B0-4DCD-AD9C-237BF561A30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\forms\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\forms\\frmdangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\forms\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\forms\\frmnhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\quanlylichlamviec\\forms\\frmthongke\u0026baocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\forms\\frmthongke\u0026baocao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\forms\\frmlichlamviec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\forms\\frmlichlamviec.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\forms\\frmlichlamviec.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\forms\\frmlichlamviec.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\forms\\frmcalam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\forms\\frmcalam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|c:\\users\\admin\\onedrive\\ltql\\doan_ltql\\quanlylichlamviec\\quanlylichlamviec\\data\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57255D16-46A3-416E-B8EE-F3EB47023939}|QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC.csproj|solutionrelative:quanlylichlamviec\\data\\nhanvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmLichLamViec.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmLichLamViec.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Forms\\frmLichLamViec.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmLichLamViec.cs [Design]",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Forms\\frmLichLamViec.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T03:32:48.227Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmDangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Forms\\frmDangNhap.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmDangNhap.cs [Design]",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Forms\\frmDangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T01:27:51.94Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmCaLam.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmCaLam.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Forms\\frmCaLam.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmCaLam.cs [Design]",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Forms\\frmCaLam.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T07:10:32.612Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmNhanVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmNhanVien.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Forms\\frmNhanVien.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmNhanVien.cs [Design]",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Forms\\frmNhanVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T04:17:13.564Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmMain.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Forms\\frmMain.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmMain.cs [Design]",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Forms\\frmMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T00:25:16.985Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QUANLYLICHLAMVIECConnection.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Data\\QUANLYLICHLAMVIECConnection.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Data\\QUANLYLICHLAMVIECConnection.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Data\\QUANLYLICHLAMVIECConnection.cs",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Data\\QUANLYLICHLAMVIECConnection.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAuwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T02:30:27.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmMain.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmMain.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Forms\\frmMain.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmMain.cs",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Forms\\frmMain.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAwwE4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T00:25:36.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "QLLichLamViecDataSet.xsd",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Reports\\QLLichLamViecDataSet.xsd",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Reports\\QLLichLamViecDataSet.xsd",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Reports\\QLLichLamViecDataSet.xsd",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Reports\\QLLichLamViecDataSet.xsd",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-03-26T01:10:48.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ThongKeLich.rdlc [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Reports\\ThongKeLich.rdlc",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Reports\\ThongKeLich.rdlc",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Reports\\ThongKeLich.rdlc [Design]",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Reports\\ThongKeLich.rdlc [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001755|",
+              "WhenOpened": "2026-03-26T00:59:24.975Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Program.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Program.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Program.cs",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBMAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T07:26:35.456Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\App.config",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\App.config",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\App.config",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-26T02:31:22.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmDangNhap.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmDangNhap.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Forms\\frmDangNhap.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmDangNhap.cs",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Forms\\frmDangNhap.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADgvzgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-26T01:29:49.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmThongKe\u0026BaoCao.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmThongKe\u0026BaoCao.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Forms\\frmThongKe\u0026BaoCao.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmThongKe\u0026BaoCao.cs [Design]",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Forms\\frmThongKe\u0026BaoCao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T11:07:02.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "frmCaLam.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmCaLam.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Forms\\frmCaLam.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmCaLam.cs",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Forms\\frmCaLam.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAswCgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T06:48:45.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "frmNhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmNhanVien.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Forms\\frmNhanVien.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmNhanVien.cs",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Forms\\frmNhanVien.cs",
+              "ViewState": "AgIAAMkAAAAAAAAAAAAcwNIAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-21T07:20:37.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmLichLamViec.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmLichLamViec.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Forms\\frmLichLamViec.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmLichLamViec.cs",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Forms\\frmLichLamViec.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAAAkwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T08:03:26.482Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmLichLamViec.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmLichLamViec.Designer.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Forms\\frmLichLamViec.Designer.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Forms\\frmLichLamViec.Designer.cs",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Forms\\frmLichLamViec.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-22T08:18:05.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "NhanVien.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Data\\NhanVien.cs",
+              "RelativeDocumentMoniker": "QUANLYLICHLAMVIEC\\Data\\NhanVien.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\OneDrive\\LTQL\\doan_ltql\\QUANLYLICHLAMVIEC\\QUANLYLICHLAMVIEC\\Data\\NhanVien.cs",
+              "RelativeToolTip": "QUANLYLICHLAMVIEC\\Data\\NhanVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-19T13:39:18.64Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
